@@ -14,4 +14,4 @@ Stopping updates for an edition happens most due to Modrinth's limitations or mo
 1. OptiCool Forge/OptiForge 1.12.2
 2. OptiCool Forge/OptiForge 1.7.10
 3. OptiCool Forge/OptiForge 1.16.5
-4. OptiCool Nostalgia/OptiGood b1.7.3 (Forge 1.20.1)
+4. OptiCool Nostalgia/OptiSuper b1.7.3 (Forge 1.20.1)
