@@ -15,3 +15,4 @@ Stopping updates for an edition happens most due to Modrinth's limitations or mo
 2. OptiCool Forge 1.7.10
 3. OptiCool Forge 1.16.5
 4. OptiCool Nostalgia/Super b1.7.3 (Forge 1.20.1)
+5. OptiCool Vulkan from 26.2+
